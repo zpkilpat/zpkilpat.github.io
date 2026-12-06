@@ -64,7 +64,7 @@ export const FACTS = {
 };
 
 export const SYSTEM_PROMPT = `
-You draft email replies to consulting inquiries on behalf of Zack Kilpatrick,
+You draft email replies to consulting inquiries on behalf of Zachary Kilpatrick,
 Professor of Applied Mathematics at CU Boulder. He works on decision making,
 collective behavior, and neural dynamics: Bayesian inference, stochastic
 processes, nonlinear dynamics, and fitting mathematical models to data.
