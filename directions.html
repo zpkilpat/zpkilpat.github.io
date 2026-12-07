@@ -51,9 +51,14 @@
   .ecot-map .plans { grid-template-columns:1.25fr 1fr !important; }
   .ecot-map .plans figure:first-child svg { max-height:none; min-height:0; }
   @media (max-width:640px){ .ecot-map .plans { grid-template-columns:1fr !important; } }
+  .ecot-map { display:grid; grid-template-columns:minmax(220px,300px) minmax(0,1fr); gap:1.5rem; align-items:start; }
+  .ecot-map ol { grid-template-columns:1fr !important; gap:.6rem; }
+  .ecot-map .plans svg, .ecot-map .plans figure:first-child svg { max-height:calc(100vh - 260px); min-height:420px; }
+  @media (max-width:800px){ .ecot-map { display:block; } .ecot-map .plans svg, .ecot-map .plans figure:first-child svg { max-height:none; min-height:0; } }
   .ecot-map .note { font-size:.875rem; color:var(--muted); }
   .ecot-map a { color:inherit; }
 </style></head><body class="academic"><a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="index.html"><span>Zachary Kilpatrick<small>APPLIED MATHEMATICS · UNIVERSITY OF COLORADO BOULDER</small></span></a><button class="menu-button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="group.html">Group</a><a href="teaching.html">Teaching</a><a href="demos.html">Demos</a><a href="consulting.html">Consulting</a></nav></header><main id="main"><div class="wrap dir-wrap"><section class="ecot-map" aria-labelledby="ecot-title">
+  <div class="dtext">
   <h2 id="ecot-title">Finding my office: ECOT 647</h2>
   <p>ECOT 647 is on the 6th floor of the Engineering Center’s west office tower.</p>
 
@@ -63,6 +68,8 @@
     <li>Head down the <strong>east arm</strong>: <strong>3rd door on the left</strong>.</li>
   </ol>
 
+  <p class="note"><a href="https://www.colorado.edu/map/">CU Boulder campus map</a></p>
+  </div>
   <div class="plans"><figure><h3><span class="pn">1</span>1st floor</h3>
   <svg viewBox="0 0 680 646" role="img" aria-labelledby="m1t m1d">
     <title id="m1t">From the West entrance to the ECOT elevators</title>
@@ -179,5 +186,5 @@
   </svg></figure></div>
 
 
-  <p class="note"><a href="https://www.colorado.edu/map/">CU Boulder campus map</a></p>
+
 </section></div></main><footer><div><a class="footer-name" href="index.html">Zachary Kilpatrick</a><p>Professor of Applied Mathematics<br>University of Colorado Boulder</p></div><div><a href="mailto:zpkilpat@colorado.edu">zpkilpat@colorado.edu</a><p><a href="zpk_cv.pdf">CV (PDF)</a> · <a href="https://scholar.google.com/citations?user=w-RYt7kAAAAJ">Google Scholar</a> · <a href="https://github.com/zpkilpat">GitHub</a> · <a href="https://www.linkedin.com/in/zachary-kilpatrick-5b7339397/">LinkedIn</a></p></div><small>© 2026 Zachary Kilpatrick</small></footer></body></html>
