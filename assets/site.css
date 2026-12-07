@@ -91,3 +91,4 @@ svg .accs{stroke:var(--acc,#8a6b21)}
 .literary-quote.poem p{line-height:1.7}.literary-quote.poem .quote-from{line-height:1.5}
 .literary-quote p{text-wrap:pretty}
 .literary-quote.balance p{text-wrap:balance}
+.wrap.teaching-note.quote-stack{padding-top:8px;padding-bottom:36px}.quote-stack .literary-quote+.literary-quote{margin-top:22px}.quote-stack .literary-quote{font-size:16px;line-height:1.5}.quote-stack .literary-quote p{margin-bottom:.4em}.quote-stack .literary-quote .quote-from{margin-bottom:6px}
