@@ -86,3 +86,4 @@ svg .accs{stroke:var(--acc,#8a6b21)}
 .academic .preprints li>span:first-child{font-size:20px}
 
 .prognostication{margin:0 auto;max-width:880px;text-align:center}.prognostication img{display:block;width:100%;height:auto;border:1px solid var(--line);box-shadow:0 10px 30px rgba(31,58,49,.12);transform:rotate(-.4deg)}.prognostication figcaption{margin-top:18px;font-family:var(--serif);font-style:italic;font-size:18px;color:var(--muted)}.prognostication cite{font-style:normal}
+.prognostication.ozy{max-width:620px}.prognostication.ozy img{transform:rotate(.3deg)}
