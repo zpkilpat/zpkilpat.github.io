@@ -28,6 +28,21 @@
   .ecot-map figure { margin:0; min-width:0; }
   .ecot-map h3 { font-size:.95rem; }
   @media (max-width:640px){ .ecot-map .plans { grid-template-columns:1fr; max-width:420px; width:auto; left:0; transform:none; } }
+  .ecot-map .tbl circle { fill:var(--bg); stroke:var(--line); stroke-width:1; }
+  .ecot-map .plans { gap:0 !important; border:1px solid var(--line); border-radius:8px; background:var(--bg); overflow:hidden; position:relative; }
+  .ecot-map .plans figure { padding:.5rem .75rem .75rem; }
+  .ecot-map .plans figure + figure { border-left:1px solid var(--line); }
+  .ecot-map .plans h3 { margin:.25rem 0 .5rem; display:flex; align-items:center; gap:.5rem; }
+  .ecot-map .pn { display:inline-flex; align-items:center; justify-content:center; width:1.4rem; height:1.4rem; border-radius:50%; background:var(--amber-s); color:#fff; font-size:.8rem; font-weight:600; flex:none; }
+  .ecot-map .plans::after { content:"\2192"; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:2rem; height:2rem; border-radius:50%; background:var(--bg); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; font-size:1.1rem; color:var(--muted); }
+  @media (max-width:640px){ .ecot-map .plans figure + figure { border-left:0; border-top:1px solid var(--line); } .ecot-map .plans::after { content:"\2193"; } }
+  .ecot-map h2 { margin-top:.5rem; }
+  .ecot-map ol { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; list-style:none; padding:0; margin:.5rem 0 .75rem; counter-reset:s; }
+  .ecot-map ol li { counter-increment:s; }
+  .ecot-map ol li::before { content:counter(s) ". "; font-weight:600; }
+  .ecot-map .plans svg { max-height:calc(100vh - 470px); min-height:380px; }
+  @media (max-width:640px){ .ecot-map ol { grid-template-columns:1fr; } .ecot-map .plans svg { max-height:none; min-height:0; } }
+  @media print { @page { size:landscape; margin:.4in; } .site-header, footer, .skip { display:none !important; } .ecot-map .plans { width:100%; left:0; transform:none; } .ecot-map .plans svg { max-height:5.2in; min-height:0; } .ecot-map { break-inside:avoid; } }
   .ecot-map .note { font-size:.875rem; color:var(--muted); }
   .ecot-map a { color:inherit; }
 </style></head><body class="academic"><a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="index.html"><span>Zachary Kilpatrick<small>APPLIED MATHEMATICS · UNIVERSITY OF COLORADO BOULDER</small></span></a><button class="menu-button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="group.html">Group</a><a href="teaching.html">Teaching</a><a href="demos.html">Demos</a><a href="consulting.html">Consulting</a></nav></header><main id="main"><div class="wrap"><section class="ecot-map" aria-labelledby="ecot-title">
@@ -40,7 +55,7 @@
     <li>Take the <strong>east arm</strong>: 647 is the <strong>3rd door on the left</strong>.</li>
   </ol>
 
-  <div class="plans"><figure><h3>From the West entrance to the elevators</h3>
+  <div class="plans"><figure><h3><span class="pn">1</span>1st floor: West entrance to the elevators</h3>
   <svg viewBox="0 0 680 690" role="img" aria-labelledby="m1t m1d">
     <title id="m1t">From the West entrance to the ECOT elevators</title>
     <desc id="m1d">First-floor plan of the lobby area, traced from the CU campus map and not to scale. The West entrance is on the west wall of the lobby, just above room 110. Walk east into the lobby, then turn left (north) up the short corridor to the elevators, whose doors face west.</desc>
@@ -55,28 +70,28 @@
     <text class="ts" x="452" y="552" text-anchor="middle">Courtyard</text>
     <rect class="gray" x="84" y="168" width="156" height="140" rx="3"/>
     <text class="on-gray" x="162" y="238" text-anchor="middle" dominant-baseline="central">Offices 120-127</text>
-    <rect class="amber" x="8" y="240" width="76" height="28" rx="3"/>
-    <text class="on-amber" x="46" y="254" text-anchor="middle" dominant-baseline="central">Stairs</text>
-    <rect class="amber" x="360" y="8" width="28" height="72" rx="3"/>
-    <text class="ts" x="394" y="48" text-anchor="start">Stairs</text>
+    <rect class="amber" x="8" y="240" width="76" height="28" rx="3"/><path d="M14.0,242V266M20.0,242V266M26.0,242V266M32.0,242V266M38.0,242V266M44.0,242V266M50.0,242V266M56.0,242V266M62.0,242V266M68.0,242V266M74.0,242V266M80.0,242V266" stroke="var(--amber-s)" stroke-width="1" fill="none"/>
+    
+    <rect class="amber" x="360" y="8" width="28" height="72" rx="3"/><path d="M362,14.0H386M362,20.0H386M362,26.0H386M362,32.0H386M362,38.0H386M362,44.0H386M362,50.0H386M362,56.0H386M362,62.0H386M362,68.0H386M362,74.0H386" stroke="var(--amber-s)" stroke-width="1" fill="none"/>
+    
     <rect class="gray" x="320" y="76" width="132" height="156" rx="3"/>
-    <text class="on-gray" x="386" y="154" text-anchor="middle" dominant-baseline="central">Coffee shop</text>
+    <text class="on-gray" x="386" y="154" text-anchor="middle" dominant-baseline="central">Coffee shop</text><g transform="translate(374,120)" fill="none" stroke="var(--gray-t)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2,8 H18 V16 a5,5 0 0 1 -5,5 H7 a5,5 0 0 1 -5,-5 Z" fill="var(--bg)"/><path d="M18,10 h2.5 a3,3 0 0 1 0,6 H18"/><path d="M6,1 q-2,2 0,4 M11,1 q-2,2 0,4"/></g>
     <rect class="gray" x="390" y="310" width="272" height="78" rx="3"/>
-    <text class="on-gray" x="526" y="349" text-anchor="middle" dominant-baseline="central">Open seating</text>
+    <text class="on-gray" x="526" y="349" text-anchor="middle" dominant-baseline="central">Open seating</text><g class="tbl"><circle cx="410" cy="328" r="6"/><circle cx="440" cy="328" r="6"/><circle cx="470" cy="328" r="6"/><circle cx="410" cy="370" r="6"/><circle cx="440" cy="370" r="6"/><circle cx="470" cy="370" r="6"/><circle cx="582" cy="328" r="6"/><circle cx="612" cy="328" r="6"/><circle cx="642" cy="328" r="6"/><circle cx="582" cy="370" r="6"/><circle cx="612" cy="370" r="6"/><circle cx="642" cy="370" r="6"/></g>
     <rect class="amber" x="276" y="260" width="40" height="100" rx="3"/>
-    <text class="on-amber" x="296" y="310" text-anchor="middle" dominant-baseline="central">E</text>
+    <g transform="translate(285,292)" fill="none" stroke="var(--amber-t)" stroke-width="1.5" stroke-linejoin="round"><rect x="1" y="9" width="20" height="26" rx="1.5" fill="var(--bg)"/><path d="M11,9V35"/><path d="M5,6 L8,1.5 L11,6 Z M13,2.5 L16,7 L19,2.5 Z" fill="var(--amber-t)" stroke="none"/></g>
     <rect class="gray" x="316" y="260" width="40" height="100" rx="3"/>
-    <text class="on-gray" x="336" y="310" text-anchor="middle" dominant-baseline="central">R</text>
+    <g transform="translate(323,296)" fill="var(--gray-t)" stroke="none"><circle cx="6" cy="3" r="2.6"/><rect x="2.5" y="7" width="7" height="11" rx="1.5"/><rect x="3" y="18" width="2.4" height="9"/><rect x="6.6" y="18" width="2.4" height="9"/><path d="M13,1 V27" stroke="var(--line)" stroke-width="1"/><circle cx="20" cy="3" r="2.6"/><path d="M20,7 L25,19 H15 Z"/><rect x="17.8" y="19" width="2" height="8"/><rect x="20.4" y="19" width="2" height="8"/></g>
     <text class="th" x="316" y="250" text-anchor="middle">Elevators</text>
     <rect class="gray" x="292" y="364" width="68" height="24" rx="3"/>
     <text class="on-gray" x="326" y="376" text-anchor="middle" dominant-baseline="central">104</text>
     <rect class="gray" x="176" y="456" width="32" height="80" rx="3"/>
-    <text class="ts" x="170" y="496" text-anchor="end" dominant-baseline="central">Some seating</text>
+    <text class="ts" x="170" y="496" text-anchor="end" dominant-baseline="central">Some seating</text><g class="tbl"><circle cx="192" cy="472" r="5.5"/><circle cx="192" cy="496" r="5.5"/><circle cx="192" cy="520" r="5.5"/></g>
     <rect class="gray" x="244" y="460" width="72" height="76" rx="3"/>
-    <text class="on-gray" x="280" y="490" text-anchor="middle" dominant-baseline="central">Open</text><text class="on-gray" x="280" y="506" text-anchor="middle" dominant-baseline="central">seating</text>
-    <rect class="amber" x="244" y="536" width="32" height="76" rx="3"/>
-    <text class="ts" x="282" y="578" text-anchor="start">Stairs</text>
-    <rect class="gray" x="320" y="438" width="264" height="22" rx="3"/><text class="on-gray" x="452" y="449" text-anchor="middle" dominant-baseline="central">Open seating</text><text class="ts" x="440" y="426" text-anchor="middle">Lobby</text>
+    <text class="on-gray" x="280" y="490" text-anchor="middle" dominant-baseline="central">Open</text><text class="on-gray" x="280" y="506" text-anchor="middle" dominant-baseline="central">seating</text><g class="tbl"><circle cx="258" cy="472" r="5.5"/><circle cx="302" cy="472" r="5.5"/><circle cx="258" cy="525" r="5.5"/><circle cx="302" cy="525" r="5.5"/></g>
+    <rect class="amber" x="244" y="536" width="32" height="76" rx="3"/><path d="M246,542.0H274M246,548.0H274M246,554.0H274M246,560.0H274M246,566.0H274M246,572.0H274M246,578.0H274M246,584.0H274M246,590.0H274M246,596.0H274M246,602.0H274M246,608.0H274" stroke="var(--amber-s)" stroke-width="1" fill="none"/>
+    
+    <rect class="gray" x="320" y="438" width="264" height="22" rx="3"/><text class="on-gray" x="452" y="449" text-anchor="middle" dominant-baseline="central">Open seating</text><g class="tbl"><circle cx="340" cy="449" r="4.5"/><circle cx="362" cy="449" r="4.5"/><circle cx="384" cy="449" r="4.5"/><circle cx="520" cy="449" r="4.5"/><circle cx="542" cy="449" r="4.5"/><circle cx="564" cy="449" r="4.5"/></g><text class="ts" x="440" y="426" text-anchor="middle">Lobby</text>
     <path class="wall" d="M352,0 L352,76 L456,76 L456,236 L392,236 L392,308 L660,308 L660,0"/>
     <path class="wall" d="M316,40 L316,236 L240,236"/>
     <path class="wall" d="M174,384 L242,384 L242,308"/>
@@ -101,10 +116,10 @@
       <text class="ts" x="86" y="86" text-anchor="end" dominant-baseline="central">mountains</text><g transform="translate(45,64)"><polygon points="0,15 9,2 14,9 18,5 28,15" fill="var(--muted)"/><polygon points="9,2 6.5,6.5 9,5.5 11.5,6.5" fill="var(--bg)"/></g>
       <text class="th" x="150" y="140" text-anchor="middle">S</text><text class="ts" x="164" y="140" text-anchor="start">Leeds</text><g transform="translate(106,124)"><ellipse cx="14" cy="27" rx="13" ry="3" fill="#000" fill-opacity=".12"/><rect x="2" y="18" width="24" height="9" rx="1.5" fill="#6aa84f" stroke="#2f6b2f" stroke-width=".8"/><rect x="4" y="12" width="24" height="9" rx="1.5" fill="#7bb85d" stroke="#2f6b2f" stroke-width=".8"/><rect x="1" y="6" width="24" height="9" rx="1.5" fill="#8fc76e" stroke="#2f6b2f" stroke-width=".8"/><circle cx="13" cy="10.5" r="2.6" fill="none" stroke="#2f6b2f" stroke-width=".9"/><text x="13" y="11" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="500" fill="#2f6b2f">$</text><ellipse cx="30" cy="25" rx="5" ry="1.8" fill="#e0a82e" stroke="#9a6b0f" stroke-width=".7"/><ellipse cx="30" cy="22.5" rx="5" ry="1.8" fill="#f0c04a" stroke="#9a6b0f" stroke-width=".7"/><ellipse cx="30" cy="20" rx="5" ry="1.8" fill="#f7d36b" stroke="#9a6b0f" stroke-width=".7"/></g>
     </g>
-    <text class="ts" x="20" y="656" text-anchor="start">E = elevators, R = restrooms. Thick lines = walls; the gap is the entrance.</text><text class="ts" x="20" y="674" text-anchor="start">Traced from the CU campus map; not to scale.</text>
+    <text class="ts" x="20" y="656" text-anchor="start">Thick lines = walls; the gap is the entrance.</text><text class="ts" x="20" y="674" text-anchor="start">Traced from the CU campus map; not to scale.</text>
   </svg></figure>
 
-  <figure><h3>On the 6th floor</h3>
+  <figure><h3><span class="pn">2</span>6th floor: east arm to ECOT 647</h3>
   <svg viewBox="0 0 680 740" role="img" aria-labelledby="m3t m3d">
     <title id="m3t">6th floor plan: ECOT 647 is the 3rd door on the left of the east arm</title>
     <desc id="m3d">Plan of the 6th floor traced from the CU campus map, not to scale. Corridors run north, south and west from the elevators in the middle, each ending in a stairwell. The east arm is a corridor with rooms on both sides; ECOT 647 is the third door on the left (north side) when walking east from the elevators.</desc>
@@ -139,13 +154,13 @@
     <rect class="gray" x="321.0" y="487.8" width="56.7" height="38.7" rx="2"/><text class="on-gray" x="349.4" y="507.2" text-anchor="middle" dominant-baseline="central">616</text>
     <rect class="gray" x="321.0" y="528.3" width="56.7" height="43.2" rx="2"/><text class="on-gray" x="349.4" y="549.9" text-anchor="middle" dominant-baseline="central">614</text>
     <rect class="gray" x="321.0" y="574.2" width="56.7" height="40.5" rx="2"/><text class="on-gray" x="349.4" y="594.5" text-anchor="middle" dominant-baseline="central">612</text>
-    <rect class="amber" x="33.0" y="274.5" width="81.0" height="25.2" rx="2"/><text class="on-amber" x="73.5" y="287.1" text-anchor="middle" dominant-baseline="central">Stairs</text>
-    <rect class="amber" x="433.5" y="16.2" width="22.5" height="78.3" rx="2"/>
-    <text class="on-amber" x="463.2" y="55.8" text-anchor="start" dominant-baseline="central" style="fill:var(--text)">Stairs</text>
-    <rect class="amber" x="304.8" y="618.3" width="25.2" height="81.9" rx="2"/>
-    <text class="ts" x="337.2" y="666.0" text-anchor="start" dominant-baseline="central">Stairs</text>
-    <rect class="amber" x="334.5" y="299.7" width="31.5" height="96.3" rx="3"/><text class="on-amber" x="350.2" y="347.9" text-anchor="middle" dominant-baseline="central">E</text>
-    <rect class="gray" x="384.0" y="299.7" width="43.2" height="114.3" rx="3"/><text class="on-gray" x="405.6" y="356.9" text-anchor="middle" dominant-baseline="central">R</text>
+    <rect class="amber" x="33.0" y="274.5" width="81.0" height="25.2" rx="2"/><path d="M39.0,276.5V297.7M45.0,276.5V297.7M51.0,276.5V297.7M57.0,276.5V297.7M63.0,276.5V297.7M69.0,276.5V297.7M75.0,276.5V297.7M81.0,276.5V297.7M87.0,276.5V297.7M93.0,276.5V297.7M99.0,276.5V297.7M105.0,276.5V297.7M111.0,276.5V297.7" stroke="var(--amber-s)" stroke-width="1" fill="none"/>
+    <rect class="amber" x="433.5" y="16.2" width="22.5" height="78.3" rx="2"/><path d="M435.5,22.2H454.0M435.5,28.2H454.0M435.5,34.2H454.0M435.5,40.2H454.0M435.5,46.2H454.0M435.5,52.2H454.0M435.5,58.2H454.0M435.5,64.2H454.0M435.5,70.2H454.0M435.5,76.2H454.0M435.5,82.2H454.0M435.5,88.2H454.0" stroke="var(--amber-s)" stroke-width="1" fill="none"/>
+    
+    <rect class="amber" x="304.8" y="618.3" width="25.2" height="81.9" rx="2"/><path d="M306.8,624.3H328.0M306.8,630.3H328.0M306.8,636.3H328.0M306.8,642.3H328.0M306.8,648.3H328.0M306.8,654.3H328.0M306.8,660.3H328.0M306.8,666.3H328.0M306.8,672.3H328.0M306.8,678.3H328.0M306.8,684.3H328.0M306.8,690.3H328.0M306.8,696.3H328.0" stroke="var(--amber-s)" stroke-width="1" fill="none"/>
+    
+    <rect class="amber" x="334.5" y="299.7" width="31.5" height="96.3" rx="3"/><g transform="translate(339.2,329.9)" fill="none" stroke="var(--amber-t)" stroke-width="1.5" stroke-linejoin="round"><rect x="1" y="9" width="20" height="26" rx="1.5" fill="var(--bg)"/><path d="M11,9V35"/><path d="M5,6 L8,1.5 L11,6 Z M13,2.5 L16,7 L19,2.5 Z" fill="var(--amber-t)" stroke="none"/></g>
+    <rect class="gray" x="384.0" y="299.7" width="43.2" height="114.3" rx="3"/><g transform="translate(392.6,342.9)" fill="var(--gray-t)" stroke="none"><circle cx="6" cy="3" r="2.6"/><rect x="2.5" y="7" width="7" height="11" rx="1.5"/><rect x="3" y="18" width="2.4" height="9"/><rect x="6.6" y="18" width="2.4" height="9"/><path d="M13,1 V27" stroke="var(--line)" stroke-width="1"/><circle cx="20" cy="3" r="2.6"/><path d="M20,7 L25,19 H15 Z"/><rect x="17.8" y="19" width="2" height="8"/><rect x="20.4" y="19" width="2" height="8"/></g>
     <text class="th" x="379.5" y="287.1" text-anchor="middle">Elevators</text>
     <polyline class="path" points="335.4,347.4 313.8,347.4 313.8,433.8 573.0,433.8" marker-end="url(#ar)"/>
     <text class="th" x="556.8" y="337.5" text-anchor="middle">East arm</text>
