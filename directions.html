@@ -36,6 +36,13 @@
   .ecot-map .pn { display:inline-flex; align-items:center; justify-content:center; width:1.4rem; height:1.4rem; border-radius:50%; background:var(--amber-s); color:#fff; font-size:.8rem; font-weight:600; flex:none; }
   .ecot-map .plans::after { content:"\2192"; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:2rem; height:2rem; border-radius:50%; background:var(--bg); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; font-size:1.1rem; color:var(--muted); }
   @media (max-width:640px){ .ecot-map .plans figure + figure { border-left:0; border-top:1px solid var(--line); } .ecot-map .plans::after { content:"\2193"; } }
+  .ecot-map h2 { margin-top:.5rem; }
+  .ecot-map ol { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; list-style:none; padding:0; margin:.5rem 0 .75rem; counter-reset:s; }
+  .ecot-map ol li { counter-increment:s; }
+  .ecot-map ol li::before { content:counter(s) ". "; font-weight:600; }
+  .ecot-map .plans svg { max-height:calc(100vh - 470px); min-height:380px; }
+  @media (max-width:640px){ .ecot-map ol { grid-template-columns:1fr; } .ecot-map .plans svg { max-height:none; min-height:0; } }
+  @media print { @page { size:landscape; margin:.4in; } .site-header, footer, .skip { display:none !important; } .ecot-map .plans { width:100%; left:0; transform:none; } .ecot-map .plans svg { max-height:5.2in; min-height:0; } .ecot-map { break-inside:avoid; } }
   .ecot-map .note { font-size:.875rem; color:var(--muted); }
   .ecot-map a { color:inherit; }
 </style></head><body class="academic"><a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="index.html"><span>Zachary Kilpatrick<small>APPLIED MATHEMATICS · UNIVERSITY OF COLORADO BOULDER</small></span></a><button class="menu-button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="group.html">Group</a><a href="teaching.html">Teaching</a><a href="demos.html">Demos</a><a href="consulting.html">Consulting</a></nav></header><main id="main"><div class="wrap"><section class="ecot-map" aria-labelledby="ecot-title">
