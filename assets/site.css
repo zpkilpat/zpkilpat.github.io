@@ -90,3 +90,4 @@ svg .accs{stroke:var(--acc,#8a6b21)}
 .literary-quote .quote-from{font-family:var(--sans);font-size:13px;letter-spacing:.2px;margin-bottom:14px}
 .literary-quote.poem p{line-height:1.7}.literary-quote.poem .quote-from{line-height:1.5}
 .literary-quote p{text-wrap:pretty}
+.literary-quote.balance p{text-wrap:balance}
