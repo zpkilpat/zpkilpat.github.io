@@ -29,6 +29,13 @@
   .ecot-map h3 { font-size:.95rem; }
   @media (max-width:640px){ .ecot-map .plans { grid-template-columns:1fr; max-width:420px; width:auto; left:0; transform:none; } }
   .ecot-map .tbl circle { fill:var(--bg); stroke:var(--line); stroke-width:1; }
+  .ecot-map .plans { gap:0 !important; border:1px solid var(--line); border-radius:8px; background:var(--bg); overflow:hidden; position:relative; }
+  .ecot-map .plans figure { padding:.5rem .75rem .75rem; }
+  .ecot-map .plans figure + figure { border-left:1px solid var(--line); }
+  .ecot-map .plans h3 { margin:.25rem 0 .5rem; display:flex; align-items:center; gap:.5rem; }
+  .ecot-map .pn { display:inline-flex; align-items:center; justify-content:center; width:1.4rem; height:1.4rem; border-radius:50%; background:var(--amber-s); color:#fff; font-size:.8rem; font-weight:600; flex:none; }
+  .ecot-map .plans::after { content:"\2192"; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:2rem; height:2rem; border-radius:50%; background:var(--bg); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; font-size:1.1rem; color:var(--muted); }
+  @media (max-width:640px){ .ecot-map .plans figure + figure { border-left:0; border-top:1px solid var(--line); } .ecot-map .plans::after { content:"\2193"; top:auto; left:50%; } }
   .ecot-map .note { font-size:.875rem; color:var(--muted); }
   .ecot-map a { color:inherit; }
 </style></head><body class="academic"><a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="index.html"><span>Zachary Kilpatrick<small>APPLIED MATHEMATICS · UNIVERSITY OF COLORADO BOULDER</small></span></a><button class="menu-button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="group.html">Group</a><a href="teaching.html">Teaching</a><a href="demos.html">Demos</a><a href="consulting.html">Consulting</a></nav></header><main id="main"><div class="wrap"><section class="ecot-map" aria-labelledby="ecot-title">
@@ -41,7 +48,7 @@
     <li>Take the <strong>east arm</strong>: 647 is the <strong>3rd door on the left</strong>.</li>
   </ol>
 
-  <div class="plans"><figure><h3>From the West entrance to the elevators</h3>
+  <div class="plans"><figure><h3><span class="pn">1</span>1st floor: West entrance to the elevators</h3>
   <svg viewBox="0 0 680 690" role="img" aria-labelledby="m1t m1d">
     <title id="m1t">From the West entrance to the ECOT elevators</title>
     <desc id="m1d">First-floor plan of the lobby area, traced from the CU campus map and not to scale. The West entrance is on the west wall of the lobby, just above room 110. Walk east into the lobby, then turn left (north) up the short corridor to the elevators, whose doors face west.</desc>
@@ -105,7 +112,7 @@
     <text class="ts" x="20" y="656" text-anchor="start">Thick lines = walls; the gap is the entrance.</text><text class="ts" x="20" y="674" text-anchor="start">Traced from the CU campus map; not to scale.</text>
   </svg></figure>
 
-  <figure><h3>On the 6th floor</h3>
+  <figure><h3><span class="pn">2</span>6th floor: east arm to ECOT 647</h3>
   <svg viewBox="0 0 680 740" role="img" aria-labelledby="m3t m3d">
     <title id="m3t">6th floor plan: ECOT 647 is the 3rd door on the left of the east arm</title>
     <desc id="m3d">Plan of the 6th floor traced from the CU campus map, not to scale. Corridors run north, south and west from the elevators in the middle, each ending in a stairwell. The east arm is a corridor with rooms on both sides; ECOT 647 is the third door on the left (north side) when walking east from the elevators.</desc>
