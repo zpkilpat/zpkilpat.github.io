@@ -89,3 +89,4 @@ svg .accs{stroke:var(--acc,#8a6b21)}
 .literary-quote{max-width:680px;margin:0 auto;padding:0 0 0 22px;border-left:2px solid var(--line);font-family:var(--serif);font-size:17px;line-height:1.6;color:var(--muted)}.literary-quote p{margin:0 0 .7em;max-width:none}.literary-quote footer{display:block;margin-top:14px;padding:0;background:none;font-family:var(--sans);font-size:13px;letter-spacing:.2px;color:var(--muted)}.literary-quote cite{font-style:italic}
 .literary-quote .quote-from{font-family:var(--sans);font-size:13px;letter-spacing:.2px;margin-bottom:14px}
 .literary-quote.poem p{line-height:1.7}.literary-quote.poem .quote-from{line-height:1.5}
+.literary-quote p{text-wrap:pretty}
