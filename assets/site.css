@@ -86,6 +86,6 @@ svg .accs{stroke:var(--acc,#8a6b21)}
 .academic .preprints li>span:first-child{font-size:20px}
 
 .prognostication{margin:0 auto;max-width:880px;text-align:center}.prognostication img{display:block;width:100%;height:auto;border:1px solid var(--line);box-shadow:0 10px 30px rgba(31,58,49,.12);transform:rotate(-.4deg)}.prognostication figcaption{margin-top:18px;font-family:var(--serif);font-style:italic;font-size:18px;color:var(--muted)}.prognostication cite{font-style:normal}
-.prognostication.ozy{max-width:620px}.prognostication.ozy img{transform:rotate(.3deg)}
 .literary-quote{max-width:680px;margin:0 auto;padding:0 0 0 22px;border-left:2px solid var(--line);font-family:var(--serif);font-size:17px;line-height:1.6;color:var(--muted)}.literary-quote p{margin:0 0 .7em;max-width:none}.literary-quote footer{display:block;margin-top:14px;padding:0;background:none;font-family:var(--sans);font-size:13px;letter-spacing:.2px;color:var(--muted)}.literary-quote cite{font-style:italic}
 .literary-quote .quote-from{font-family:var(--sans);font-size:13px;letter-spacing:.2px;margin-bottom:14px}
+.literary-quote.poem p{line-height:1.7}.literary-quote.poem .quote-from{line-height:1.5}
