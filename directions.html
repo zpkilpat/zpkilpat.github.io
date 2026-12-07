@@ -24,13 +24,17 @@
   .ecot-map .wall { fill:none; stroke:var(--text); stroke-width:3; stroke-linejoin:miter; stroke-linecap:butt; }
   .ecot-map .eastpath { stroke:#1D9E75; stroke-width:2.5; fill:none; }
   .ecot-map .path { stroke:var(--amber-s); stroke-width:2.5; fill:none; }
+  .ecot-map .plans { display:grid; grid-template-columns:1fr 1fr; gap:1rem; max-width:980px; align-items:start; }
+  .ecot-map figure { margin:0; min-width:0; }
+  .ecot-map h3 { font-size:.95rem; }
+  @media (max-width:640px){ .ecot-map .plans { grid-template-columns:1fr; max-width:420px; } }
   .ecot-map .note { font-size:.875rem; color:var(--muted); }
   .ecot-map a { color:inherit; }
 </style></head><body class="academic"><a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="index.html"><span>Zachary Kilpatrick<small>APPLIED MATHEMATICS · UNIVERSITY OF COLORADO BOULDER</small></span></a><button class="menu-button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="group.html">Group</a><a href="teaching.html">Teaching</a><a href="demos.html">Demos</a><a href="consulting.html">Consulting</a></nav></header><main id="main"><div class="wrap"><section class="ecot-map" aria-labelledby="ecot-title">
   <h2 id="ecot-title">Finding my office: ECOT 647</h2>
   <p>My office is ECOT 647: 6th floor of the office tower on the west side of the Engineering Center (Colorado Ave and Regent Dr).</p>
 
-  <h3>From the West entrance to the elevators</h3>
+  <div class="plans"><figure><h3>From the West entrance to the elevators</h3>
   <svg viewBox="0 0 680 690" role="img" aria-labelledby="m1t m1d">
     <title id="m1t">From the West entrance to the ECOT elevators</title>
     <desc id="m1d">First-floor plan of the lobby area, traced from the CU campus map and not to scale. The West entrance is on the west wall of the lobby, just above room 110. Walk east into the lobby, then turn left (north) up the short corridor to the elevators, whose doors face west.</desc>
@@ -92,9 +96,9 @@
       <text class="th" x="150" y="140" text-anchor="middle">S</text><text class="ts" x="164" y="140" text-anchor="start">Leeds Business</text><g transform="translate(106,124)"><ellipse cx="14" cy="27" rx="13" ry="3" fill="#000" fill-opacity=".12"/><rect x="2" y="18" width="24" height="9" rx="1.5" fill="#6aa84f" stroke="#2f6b2f" stroke-width=".8"/><rect x="4" y="12" width="24" height="9" rx="1.5" fill="#7bb85d" stroke="#2f6b2f" stroke-width=".8"/><rect x="1" y="6" width="24" height="9" rx="1.5" fill="#8fc76e" stroke="#2f6b2f" stroke-width=".8"/><circle cx="13" cy="10.5" r="2.6" fill="none" stroke="#2f6b2f" stroke-width=".9"/><text x="13" y="11" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="500" fill="#2f6b2f">$</text><ellipse cx="30" cy="25" rx="5" ry="1.8" fill="#e0a82e" stroke="#9a6b0f" stroke-width=".7"/><ellipse cx="30" cy="22.5" rx="5" ry="1.8" fill="#f0c04a" stroke="#9a6b0f" stroke-width=".7"/><ellipse cx="30" cy="20" rx="5" ry="1.8" fill="#f7d36b" stroke="#9a6b0f" stroke-width=".7"/></g>
     </g>
     <text class="ts" x="20" y="656" text-anchor="start">E = elevators, R = restrooms. Thick lines = walls; the gap is the entrance.</text><text class="ts" x="20" y="674" text-anchor="start">Traced from the CU campus map; not to scale.</text>
-  </svg>
+  </svg></figure>
 
-  <h3>On the 6th floor</h3>
+  <figure><h3>On the 6th floor</h3>
   <svg viewBox="0 0 680 740" role="img" aria-labelledby="m3t m3d">
     <title id="m3t">6th floor plan: ECOT 647 is the 3rd door on the left of the east arm</title>
     <desc id="m3d">Plan of the 6th floor traced from the CU campus map, not to scale. Corridors run north, south and west from the elevators in the middle, each ending in a stairwell. The east arm is a corridor with rooms on both sides; ECOT 647 is the third door on the left (north side) when walking east from the elevators.</desc>
@@ -143,7 +147,7 @@
     <text class="ts" x="555.0" y="576.0" text-anchor="middle">(walking east from the elevators)</text>
     <g aria-hidden="true"><circle cx="150" cy="86" r="40" class="outline"/><polygon points="150,48 157,79 189,86 157,93 150,124 143,93 111,86 143,79" fill="var(--text)" fill-opacity=".12" stroke="var(--text)" stroke-width=".75"/><polygon points="150,48 157,79 143,79" fill="var(--amber-s)" stroke="var(--amber-s)" stroke-width=".75"/><text class="th" x="150" y="42" text-anchor="middle">N</text><text class="ts" x="150" y="24" text-anchor="middle">Colorado Ave</text><g transform="translate(86,10)" fill="var(--muted)"><rect x="0" y="7" width="22" height="6" rx="2"/><polygon points="4,7 7,2 15,2 18,7"/><circle cx="6" cy="14" r="2.3"/><circle cx="16" cy="14" r="2.3"/><line x1="-4" y1="6" x2="-10" y2="6" stroke="var(--muted)" stroke-width="1.5" stroke-linecap="round"/><line x1="-4" y1="10" x2="-12" y2="10" stroke="var(--muted)" stroke-width="1.5" stroke-linecap="round"/></g><text class="th" x="198" y="86" text-anchor="start" dominant-baseline="central">E</text><text class="ts" x="214" y="86" text-anchor="start" dominant-baseline="central">Regent Dr</text><g transform="translate(228,93)" fill="var(--muted)"><rect x="0" y="7" width="22" height="6" rx="2"/><polygon points="4,7 7,2 15,2 18,7"/><circle cx="6" cy="14" r="2.3"/><circle cx="16" cy="14" r="2.3"/></g><rect x="254" y="93" width="14" height="14" rx="2" fill="#378ADD"/><text x="261" y="101" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="500" fill="#fff">P</text><text class="th" x="102" y="86" text-anchor="end" dominant-baseline="central">W</text><text class="ts" x="86" y="86" text-anchor="end" dominant-baseline="central">mountains</text><g transform="translate(45,64)"><polygon points="0,15 9,2 14,9 18,5 28,15" fill="var(--muted)"/><polygon points="9,2 6.5,6.5 9,5.5 11.5,6.5" fill="var(--bg)"/></g><text class="th" x="150" y="140" text-anchor="middle">S</text><text class="ts" x="164" y="140" text-anchor="start">Leeds Business</text><g transform="translate(106,124)"><ellipse cx="14" cy="27" rx="13" ry="3" fill="#000" fill-opacity=".12"/><rect x="2" y="18" width="24" height="9" rx="1.5" fill="#6aa84f" stroke="#2f6b2f" stroke-width=".8"/><rect x="4" y="12" width="24" height="9" rx="1.5" fill="#7bb85d" stroke="#2f6b2f" stroke-width=".8"/><rect x="1" y="6" width="24" height="9" rx="1.5" fill="#8fc76e" stroke="#2f6b2f" stroke-width=".8"/><circle cx="13" cy="10.5" r="2.6" fill="none" stroke="#2f6b2f" stroke-width=".9"/><text x="13" y="11" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="500" fill="#2f6b2f">$</text><ellipse cx="30" cy="25" rx="5" ry="1.8" fill="#e0a82e" stroke="#9a6b0f" stroke-width=".7"/><ellipse cx="30" cy="22.5" rx="5" ry="1.8" fill="#f0c04a" stroke="#9a6b0f" stroke-width=".7"/><ellipse cx="30" cy="20" rx="5" ry="1.8" fill="#f7d36b" stroke="#9a6b0f" stroke-width=".7"/></g></g>
     <text class="ts" x="20" y="729.0" text-anchor="start">Traced from the CU campus map; not to scale.</text>
-  </svg>
+  </svg></figure></div>
 
   <ol>
     <li>Enter at the <strong>West entrance</strong> (1st floor) and <strong>turn left</strong> to the elevators.</li>
