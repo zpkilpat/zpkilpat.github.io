@@ -48,6 +48,9 @@
   .ecot-map h2 { margin:.6rem 0 .1rem; }
   .ecot-map p { max-width:none; margin:.15rem 0; }
   .ecot-map .plans svg { max-height:calc(100vh - 430px); }
+  .ecot-map .plans { grid-template-columns:1.25fr 1fr !important; }
+  .ecot-map .plans figure:first-child svg { max-height:none; min-height:0; }
+  @media (max-width:640px){ .ecot-map .plans { grid-template-columns:1fr !important; } }
   .ecot-map .note { font-size:.875rem; color:var(--muted); }
   .ecot-map a { color:inherit; }
 </style></head><body class="academic"><a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="index.html"><span>Zachary Kilpatrick<small>APPLIED MATHEMATICS · UNIVERSITY OF COLORADO BOULDER</small></span></a><button class="menu-button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="group.html">Group</a><a href="teaching.html">Teaching</a><a href="demos.html">Demos</a><a href="consulting.html">Consulting</a></nav></header><main id="main"><div class="wrap dir-wrap"><section class="ecot-map" aria-labelledby="ecot-title">
@@ -61,7 +64,7 @@
   </ol>
 
   <div class="plans"><figure><h3><span class="pn">1</span>1st floor: West entrance to the elevators</h3>
-  <svg viewBox="0 0 680 690" role="img" aria-labelledby="m1t m1d">
+  <svg viewBox="0 0 680 646" role="img" aria-labelledby="m1t m1d">
     <title id="m1t">From the West entrance to the ECOT elevators</title>
     <desc id="m1d">First-floor plan of the lobby area, traced from the CU campus map and not to scale. The West entrance is on the west wall of the lobby, just above room 110. Walk east into the lobby, then turn left (north) up the short corridor to the elevators, whose doors face west.</desc>
     <defs>
@@ -121,7 +124,7 @@
       <text class="ts" x="86" y="86" text-anchor="end" dominant-baseline="central">mountains</text><g transform="translate(45,64)"><polygon points="0,15 9,2 14,9 18,5 28,15" fill="var(--muted)"/><polygon points="9,2 6.5,6.5 9,5.5 11.5,6.5" fill="var(--bg)"/></g>
       <text class="th" x="150" y="140" text-anchor="middle">S</text><text class="ts" x="164" y="140" text-anchor="start">Leeds</text><g transform="translate(106,124)"><ellipse cx="14" cy="27" rx="13" ry="3" fill="#000" fill-opacity=".12"/><rect x="2" y="18" width="24" height="9" rx="1.5" fill="#6aa84f" stroke="#2f6b2f" stroke-width=".8"/><rect x="4" y="12" width="24" height="9" rx="1.5" fill="#7bb85d" stroke="#2f6b2f" stroke-width=".8"/><rect x="1" y="6" width="24" height="9" rx="1.5" fill="#8fc76e" stroke="#2f6b2f" stroke-width=".8"/><circle cx="13" cy="10.5" r="2.6" fill="none" stroke="#2f6b2f" stroke-width=".9"/><text x="13" y="11" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="500" fill="#2f6b2f">$</text><ellipse cx="30" cy="25" rx="5" ry="1.8" fill="#e0a82e" stroke="#9a6b0f" stroke-width=".7"/><ellipse cx="30" cy="22.5" rx="5" ry="1.8" fill="#f0c04a" stroke="#9a6b0f" stroke-width=".7"/><ellipse cx="30" cy="20" rx="5" ry="1.8" fill="#f7d36b" stroke="#9a6b0f" stroke-width=".7"/></g>
     </g>
-    <text class="ts" x="20" y="656" text-anchor="start">Thick lines = walls; the gap is the entrance.</text><text class="ts" x="20" y="674" text-anchor="start">Traced from the CU campus map; not to scale.</text>
+    
   </svg></figure>
 
   <figure><h3><span class="pn">2</span>6th floor: east arm to ECOT 647</h3>
