@@ -84,3 +84,5 @@ svg .accs{stroke:var(--acc,#8a6b21)}
 .preprints .pub-themes{margin-top:10px}.preprints .pub-theme span{display:inline;margin-top:0;font-size:12px}
 .preprints li>span:first-child{font-family:var(--serif);font-size:22px;color:inherit;margin-top:0}
 .academic .preprints li>span:first-child{font-size:20px}
+
+.prognostication{margin:0 auto;max-width:880px;text-align:center}.prognostication img{display:block;width:100%;height:auto;border:1px solid var(--line);box-shadow:0 10px 30px rgba(31,58,49,.12);transform:rotate(-.4deg)}.prognostication figcaption{margin-top:18px;font-family:var(--serif);font-style:italic;font-size:18px;color:var(--muted)}.prognostication .eyebrow{display:block;font-style:normal;color:var(--accent);margin-bottom:6px}
