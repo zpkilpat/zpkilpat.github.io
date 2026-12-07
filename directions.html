@@ -24,10 +24,10 @@
   .ecot-map .wall { fill:none; stroke:var(--text); stroke-width:3; stroke-linejoin:miter; stroke-linecap:butt; }
   .ecot-map .eastpath { stroke:#1D9E75; stroke-width:2.5; fill:none; }
   .ecot-map .path { stroke:var(--amber-s); stroke-width:2.5; fill:none; }
-  .ecot-map .plans { display:grid; grid-template-columns:1fr 1fr; gap:1rem; max-width:1200px; align-items:start; }
+  .ecot-map .plans { display:grid; grid-template-columns:1fr 1fr; gap:1rem; width:min(1500px,94vw); max-width:none; position:relative; left:50%; transform:translateX(-50%); align-items:start; }
   .ecot-map figure { margin:0; min-width:0; }
   .ecot-map h3 { font-size:.95rem; }
-  @media (max-width:640px){ .ecot-map .plans { grid-template-columns:1fr; max-width:420px; } }
+  @media (max-width:640px){ .ecot-map .plans { grid-template-columns:1fr; max-width:420px; width:auto; left:0; transform:none; } }
   .ecot-map .note { font-size:.875rem; color:var(--muted); }
   .ecot-map a { color:inherit; }
 </style></head><body class="academic"><a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="index.html"><span>Zachary Kilpatrick<small>APPLIED MATHEMATICS · UNIVERSITY OF COLORADO BOULDER</small></span></a><button class="menu-button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="group.html">Group</a><a href="teaching.html">Teaching</a><a href="demos.html">Demos</a><a href="consulting.html">Consulting</a></nav></header><main id="main"><div class="wrap"><section class="ecot-map" aria-labelledby="ecot-title">
