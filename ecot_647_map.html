@@ -13,23 +13,24 @@
   .ecot-map h3 { font-size:1rem; font-weight:500; margin:1.5rem 0 .5rem; }
   .ecot-map p, .ecot-map li { font-size:1rem; margin:.25rem 0; }
   .ecot-map ol { padding-left:1.25rem; }
-  .ecot-map svg { width:100%; height:auto; display:block; background:var(--bg); }
+  .ecot-map svg { width:100%; height:auto; display:block; background:var(--bg); text-rendering:geometricPrecision; }
+  .ecot-map svg rect, .ecot-map svg path, .ecot-map svg line, .ecot-map svg polyline { shape-rendering:geometricPrecision; }
   .ecot-map .t  { font-size:14px; fill:var(--text); }
   .ecot-map .ts { font-size:12px; fill:var(--muted); }
   .ecot-map .th { font-size:14px; font-weight:500; fill:var(--text); }
-  .ecot-map .gray  { fill:var(--gray);  stroke:var(--line); stroke-width:.5; }
+  .ecot-map .gray  { fill:var(--gray);  stroke:var(--text); stroke-width:1; stroke-opacity:.75; }
   .ecot-map .coral { fill:var(--coral); stroke:var(--coral-s); stroke-width:1.5; }
-  .ecot-map .amber { fill:var(--amber); stroke:var(--amber-s); stroke-width:1; }
-  .ecot-map .on-gray  { fill:var(--gray-t); font-size:12px; }
+  .ecot-map .amber { fill:var(--amber); stroke:var(--amber-s); stroke-width:1.25; }
+  .ecot-map .on-gray  { fill:var(--gray-t); font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
   .ecot-map .on-coral { fill:var(--coral-t); font-size:14px; font-weight:500; }
   .ecot-map .on-coral-s { fill:var(--coral-t); font-size:12px; }
   .ecot-map .on-amber { fill:var(--amber-t); font-size:12px; font-weight:500; }
-  .ecot-map .outline { fill:none; stroke:var(--line); stroke-width:.5; stroke-dasharray:4 4; }
+  .ecot-map .outline { fill:none; stroke:var(--line); stroke-width:.75; stroke-dasharray:6 3 1 3; }
   .ecot-map .road { fill:var(--gray); stroke:var(--line); stroke-width:.5; }
-  .ecot-map .floorwall { fill:var(--floor); stroke:var(--text); stroke-width:3; stroke-linejoin:miter; }
-  .ecot-map .wall { fill:none; stroke:var(--text); stroke-width:3; stroke-linejoin:miter; stroke-linecap:butt; }
+  .ecot-map .floorwall { fill:var(--floor); stroke:var(--text); stroke-width:2.5; stroke-linejoin:miter; }
+  .ecot-map .wall { fill:none; stroke:var(--text); stroke-width:2.5; stroke-linejoin:miter; stroke-linecap:butt; }
   .ecot-map .eastpath { stroke:#1D9E75; stroke-width:2.5; fill:none; }
-  .ecot-map .path { stroke:var(--amber-s); stroke-width:2.5; fill:none; }
+  .ecot-map .path { stroke:var(--amber-s); stroke-width:2.5; fill:none; stroke-linecap:round; stroke-linejoin:round; }
   .ecot-map .note { font-size:.875rem; color:var(--muted); }
   .ecot-map a { color:inherit; }
 </style>
