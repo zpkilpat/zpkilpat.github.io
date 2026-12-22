@@ -5,6 +5,7 @@ document.querySelectorAll('input[type=range]').forEach(input=>{const update=()=>
 const search=document.querySelector('#publication-search');
 let activeTheme='';
 const applyPublicationFilter=()=>{const q=(search?.value||'').toLowerCase().trim();let count=0;document.querySelectorAll('.publication,.preprints li').forEach(item=>{const ok=item.textContent.toLowerCase().includes(q)&&(!activeTheme||(item.dataset.theme||'').split(' ').includes(activeTheme));item.hidden=!ok;if(ok&&item.classList.contains('publication'))count++});document.querySelector('#publication-count').textContent=`${count} publications`;document.querySelector('#no-publications').hidden=count>0};
+if(document.querySelector('#publication-count'))applyPublicationFilter();
 search?.addEventListener('input',applyPublicationFilter);
 document.querySelectorAll('.theme-chip,.pub-theme').forEach(b=>b.addEventListener('click',()=>{activeTheme=activeTheme===b.dataset.theme?'':b.dataset.theme;document.querySelectorAll('.theme-chip').forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.theme===activeTheme)));applyPublicationFilter()}));
 const inquiry=document.querySelector('#inquiry');
